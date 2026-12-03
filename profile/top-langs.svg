@@ -23,27 +23,27 @@
   </defs>
   <g clip-path="url(#language-bar)">
     <rect x="26" y="58" width="308" height="8" fill="#30363d"/>
-    <rect x="26.00" y="58" width="152.36" height="8" fill="#c065db"/><rect x="178.36" y="58" width="52.50" height="8" fill="#e34c26"/><rect x="230.86" y="58" width="31.55" height="8" fill="#dea584"/><rect x="262.42" y="58" width="19.51" height="8" fill="#3178c6"/><rect x="281.93" y="58" width="18.19" height="8" fill="#555555"/><rect x="300.12" y="58" width="13.59" height="8" fill="#3572A5"/>
+    <rect x="26.00" y="58" width="152.09" height="8" fill="#c065db"/><rect x="178.09" y="58" width="52.73" height="8" fill="#e34c26"/><rect x="230.82" y="58" width="31.69" height="8" fill="#dea584"/><rect x="262.51" y="58" width="19.59" height="8" fill="#3178c6"/><rect x="282.10" y="58" width="18.27" height="8" fill="#555555"/><rect x="300.37" y="58" width="13.65" height="8" fill="#3572A5"/>
   </g>
   <g>
       <circle cx="28" cy="94" r="5" fill="#c065db"/>
       <text x="40" y="99" class="language">Emacs Lisp</text>
-      <text x="174" y="99" text-anchor="end" class="percentage">49.5%</text>
+      <text x="174" y="99" text-anchor="end" class="percentage">49.4%</text>
     </g>
   <g>
       <circle cx="190" cy="94" r="5" fill="#e34c26"/>
       <text x="202" y="99" class="language">HTML</text>
-      <text x="336" y="99" text-anchor="end" class="percentage">17.0%</text>
+      <text x="336" y="99" text-anchor="end" class="percentage">17.1%</text>
     </g>
   <g>
       <circle cx="28" cy="124" r="5" fill="#dea584"/>
       <text x="40" y="129" class="language">Rust</text>
-      <text x="174" y="129" text-anchor="end" class="percentage">10.2%</text>
+      <text x="174" y="129" text-anchor="end" class="percentage">10.3%</text>
     </g>
   <g>
       <circle cx="190" cy="124" r="5" fill="#3178c6"/>
       <text x="202" y="129" class="language">TypeScript</text>
-      <text x="336" y="129" text-anchor="end" class="percentage">6.3%</text>
+      <text x="336" y="129" text-anchor="end" class="percentage">6.4%</text>
     </g>
   <g>
       <circle cx="28" cy="154" r="5" fill="#555555"/>
@@ -55,5 +55,5 @@
       <text x="202" y="159" class="language">Python</text>
       <text x="336" y="159" text-anchor="end" class="percentage">4.4%</text>
     </g>
-  <text x="334" y="178" text-anchor="end" class="updated">Updated 2026-12-01 UTC</text>
+  <text x="334" y="178" text-anchor="end" class="updated">Updated 2026-12-03 UTC</text>
 </svg>
