@@ -23,7 +23,7 @@
   </defs>
   <g clip-path="url(#language-bar)">
     <rect x="26" y="58" width="308" height="8" fill="#30363d"/>
-    <rect x="26.00" y="58" width="152.02" height="8" fill="#c065db"/><rect x="178.02" y="58" width="52.77" height="8" fill="#e34c26"/><rect x="230.79" y="58" width="31.49" height="8" fill="#dea584"/><rect x="262.27" y="58" width="19.47" height="8" fill="#3178c6"/><rect x="281.74" y="58" width="18.15" height="8" fill="#555555"/><rect x="299.89" y="58" width="13.64" height="8" fill="#3572A5"/>
+    <rect x="26.00" y="58" width="152.27" height="8" fill="#c065db"/><rect x="178.27" y="58" width="52.68" height="8" fill="#e34c26"/><rect x="230.95" y="58" width="31.44" height="8" fill="#dea584"/><rect x="262.39" y="58" width="19.44" height="8" fill="#3178c6"/><rect x="281.82" y="58" width="18.12" height="8" fill="#555555"/><rect x="299.94" y="58" width="13.61" height="8" fill="#3572A5"/>
   </g>
   <g>
       <circle cx="28" cy="94" r="5" fill="#c065db"/>
@@ -55,5 +55,5 @@
       <text x="202" y="159" class="language">Python</text>
       <text x="336" y="159" text-anchor="end" class="percentage">4.4%</text>
     </g>
-  <text x="334" y="178" text-anchor="end" class="updated">Updated 2026-12-08 UTC</text>
+  <text x="334" y="178" text-anchor="end" class="updated">Updated 2026-12-09 UTC</text>
 </svg>
