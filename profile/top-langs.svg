@@ -23,12 +23,12 @@
   </defs>
   <g clip-path="url(#language-bar)">
     <rect x="26" y="58" width="308" height="8" fill="#30363d"/>
-    <rect x="26.00" y="58" width="150.23" height="8" fill="#c065db"/><rect x="176.23" y="58" width="51.97" height="8" fill="#e34c26"/><rect x="228.20" y="58" width="31.01" height="8" fill="#dea584"/><rect x="259.22" y="58" width="19.17" height="8" fill="#3178c6"/><rect x="278.39" y="58" width="17.87" height="8" fill="#555555"/><rect x="296.26" y="58" width="13.50" height="8" fill="#3572A5"/>
+    <rect x="26.00" y="58" width="150.12" height="8" fill="#c065db"/><rect x="176.12" y="58" width="52.00" height="8" fill="#e34c26"/><rect x="228.12" y="58" width="31.04" height="8" fill="#dea584"/><rect x="259.16" y="58" width="19.19" height="8" fill="#3178c6"/><rect x="278.35" y="58" width="17.89" height="8" fill="#555555"/><rect x="296.23" y="58" width="13.51" height="8" fill="#3572A5"/>
   </g>
   <g>
       <circle cx="28" cy="94" r="5" fill="#c065db"/>
       <text x="40" y="99" class="language">Emacs Lisp</text>
-      <text x="174" y="99" text-anchor="end" class="percentage">48.8%</text>
+      <text x="174" y="99" text-anchor="end" class="percentage">48.7%</text>
     </g>
   <g>
       <circle cx="190" cy="94" r="5" fill="#e34c26"/>
@@ -55,5 +55,5 @@
       <text x="202" y="159" class="language">Python</text>
       <text x="336" y="159" text-anchor="end" class="percentage">4.4%</text>
     </g>
-  <text x="334" y="178" text-anchor="end" class="updated">Updated 2027-01-01 UTC</text>
+  <text x="334" y="178" text-anchor="end" class="updated">Updated 2027-01-02 UTC</text>
 </svg>
